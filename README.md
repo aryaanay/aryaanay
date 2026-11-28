@@ -17,6 +17,8 @@ I’m interested in how people make decisions under uncertainty, especially in f
 ## Published skills
 
 **[Build, Review, and Release](https://github.com/aryaanay/build-review-release#readme)** is a reusable Codex skill for planning a project, testing it, and checking that it’s ready to publish. It uses the tools already in your workspace. The repository includes setup instructions for using it across projects or sharing it with a team.
+**[Scheduled Run Audit](https://github.com/aryaanay/scheduled-run-audit/blob/main/SKILL.md)** helps diagnose missed or delayed GitHub Actions runs and decide whether a catch-up is safe.
+
 
 ## Tech stack
 
