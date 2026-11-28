@@ -114,12 +114,12 @@ flowchart LR
 ## Recent public activity
 
 <!-- activity:start -->
+- **Nov 28, 2026** — Opened repository in [scheduled-run-audit](https://github.com/aryaanay/scheduled-run-audit)
 - **Nov 27, 2026** — Opened repository in [skill-scout](https://github.com/aryaanay/skill-scout)
 - **Nov 24, 2026** — Opened repository in [careerops-public-feed](https://github.com/aryaanay/careerops-public-feed)
 - **Nov 24, 2026** — Updated code in [build-review-release](https://github.com/aryaanay/build-review-release/commits)
 - **Nov 24, 2026** — Opened repository in [build-review-release](https://github.com/aryaanay/build-review-release)
 - **Nov 19, 2026** — Updated code in [ai-narrative-reality-gap](https://github.com/aryaanay/ai-narrative-reality-gap/commits)
-- **Nov 19, 2026** — Opened repository in [ai-narrative-reality-gap](https://github.com/aryaanay/ai-narrative-reality-gap)
 <!-- activity:end -->
 
 ## Get in touch
