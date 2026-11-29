@@ -20,6 +20,8 @@ I’m interested in how people make decisions under uncertainty, especially in f
 **[Scheduled Run Audit](https://github.com/aryaanay/scheduled-run-audit/blob/main/SKILL.md)** helps diagnose missed or delayed GitHub Actions runs and decide whether a catch-up is safe.
 
 
+**[Join Cardinality Audit](https://github.com/aryaanay/join-cardinality-audit/blob/main/SKILL.md)** helps predict row counts and diagnose missing or duplicated rows in data joins.
+
 ## Tech stack
 
 <picture>
