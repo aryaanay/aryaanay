@@ -17,8 +17,8 @@ I’m interested in how people make decisions under uncertainty, especially in f
 ## Published skills
 
 **[Build, Review, and Release](https://github.com/aryaanay/build-review-release#readme)** is a reusable Codex skill for planning a project, testing it, and checking that it’s ready to publish. It uses the tools already in your workspace. The repository includes setup instructions for using it across projects or sharing it with a team.
-**[Scheduled Run Audit](https://github.com/aryaanay/scheduled-run-audit/blob/main/SKILL.md)** helps diagnose missed or delayed GitHub Actions runs and decide whether a catch-up is safe.
 
+**[Scheduled Run Audit](https://github.com/aryaanay/scheduled-run-audit/blob/main/SKILL.md)** helps diagnose missed or delayed GitHub Actions runs and decide whether a catch-up is safe.
 
 **[Join Cardinality Audit](https://github.com/aryaanay/join-cardinality-audit/blob/main/SKILL.md)** helps predict row counts and diagnose missing or duplicated rows in data joins.
 
@@ -94,18 +94,13 @@ The simulator only checked for fills right after it posted a quote. A fill betwe
 
 ### AI Narrative Reality Gap
 
-[AI Narrative Reality Gap](https://github.com/aryaanay/ai-narrative-reality-gap#readme) lays out a study of S&P 100 companies. The plan compares a score based on evidence behind AI claims with a baseline that counts AI keywords. Data collection is next.
+An AACUW research project that looks at what public companies say they have shipped or put into use with AI. The browser tool learns from your labels to rank unread SEC filing passages. A separate study found that adding AI disclosure features did not improve return forecasts on the 2025 holdout.
 
-```mermaid
-flowchart LR
-    A[Public filings] --> B[Extract AI claims]
-    B --> C[Score supporting evidence]
-    B --> D[Count AI keywords]
-    C --> E[Compare against later returns]
-    D --> E
-```
+<picture>
+  <img src="https://github.com/aryaanay/ai-narrative-reality-gap/raw/refs/heads/main/results/holdout.png" alt="2025 holdout forecast error. Historical average: 7.67 percentage points. AI keywords: 9.13. AI disclosure features: 9.70. Lower is better.">
+</picture>
 
-[Read the research plan](https://github.com/aryaanay/ai-narrative-reality-gap#plan) | [See the data sources](https://github.com/aryaanay/ai-narrative-reality-gap#data)
+[Try the deployment review tool](https://github.com/aryaanay/ai-narrative-reality-gap#try-the-deployment-review-tool) | [Read the paper](https://github.com/aryaanay/ai-narrative-reality-gap/blob/main/docs/paper.md) | [See the data sources](https://github.com/aryaanay/ai-narrative-reality-gap/blob/main/docs/data_sources.md)
 
 ### CommUHub
 
