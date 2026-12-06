@@ -18,7 +18,7 @@ text { fill:var(--ink); font:20px system-ui,sans-serif; }
 }
 </style>
 <text x="6" y="26">TypeScript</text>
-<text x="492" y="26" text-anchor="end">37.2%</text>
+<text x="492" y="26" text-anchor="end">37.0%</text>
 <circle class="track" cx="164" cy="20" r="3.4"/>
 <circle class="lit" cx="164" cy="20" r="3.4" opacity="1.00"/>
 <circle class="sweep" cx="164" cy="20" r="3.4" style="animation-delay:0.00s"/>
@@ -41,7 +41,7 @@ text { fill:var(--ink); font:20px system-ui,sans-serif; }
 <circle class="lit" cx="236" cy="20" r="3.4" opacity="1.00"/>
 <circle class="sweep" cx="236" cy="20" r="3.4" style="animation-delay:0.42s"/>
 <circle class="track" cx="248" cy="20" r="3.4"/>
-<circle class="lit" cx="248" cy="20" r="3.4" opacity="0.44"/>
+<circle class="lit" cx="248" cy="20" r="3.4" opacity="0.41"/>
 <circle class="track" cx="260" cy="20" r="3.4"/>
 <circle class="track" cx="272" cy="20" r="3.4"/>
 <circle class="track" cx="284" cy="20" r="3.4"/>
@@ -55,7 +55,7 @@ text { fill:var(--ink); font:20px system-ui,sans-serif; }
 <circle class="track" cx="380" cy="20" r="3.4"/>
 <circle class="track" cx="392" cy="20" r="3.4"/>
 <text x="6" y="56">Jupyter</text>
-<text x="492" y="56" text-anchor="end">35.8%</text>
+<text x="492" y="56" text-anchor="end">35.6%</text>
 <circle class="track" cx="164" cy="50" r="3.4"/>
 <circle class="lit" cx="164" cy="50" r="3.4" opacity="1.00"/>
 <circle class="sweep" cx="164" cy="50" r="3.4" style="animation-delay:0.00s"/>
@@ -92,7 +92,7 @@ text { fill:var(--ink); font:20px system-ui,sans-serif; }
 <circle class="track" cx="380" cy="50" r="3.4"/>
 <circle class="track" cx="392" cy="50" r="3.4"/>
 <text x="6" y="86">HTML</text>
-<text x="492" y="86" text-anchor="end">23.5%</text>
+<text x="492" y="86" text-anchor="end">23.4%</text>
 <circle class="track" cx="164" cy="80" r="3.4"/>
 <circle class="lit" cx="164" cy="80" r="3.4" opacity="1.00"/>
 <circle class="sweep" cx="164" cy="80" r="3.4" style="animation-delay:0.00s"/>
@@ -106,7 +106,7 @@ text { fill:var(--ink); font:20px system-ui,sans-serif; }
 <circle class="lit" cx="200" cy="80" r="3.4" opacity="1.00"/>
 <circle class="sweep" cx="200" cy="80" r="3.4" style="animation-delay:0.21s"/>
 <circle class="track" cx="212" cy="80" r="3.4"/>
-<circle class="lit" cx="212" cy="80" r="3.4" opacity="0.71"/>
+<circle class="lit" cx="212" cy="80" r="3.4" opacity="0.68"/>
 <circle class="sweep" cx="212" cy="80" r="3.4" style="animation-delay:0.28s"/>
 <circle class="track" cx="224" cy="80" r="3.4"/>
 <circle class="track" cx="236" cy="80" r="3.4"/>
@@ -124,9 +124,9 @@ text { fill:var(--ink); font:20px system-ui,sans-serif; }
 <circle class="track" cx="380" cy="80" r="3.4"/>
 <circle class="track" cx="392" cy="80" r="3.4"/>
 <text x="6" y="116">JavaScript</text>
-<text x="492" y="116" text-anchor="end">1.4%</text>
+<text x="492" y="116" text-anchor="end">1.8%</text>
 <circle class="track" cx="164" cy="110" r="3.4"/>
-<circle class="lit" cx="164" cy="110" r="3.4" opacity="0.30"/>
+<circle class="lit" cx="164" cy="110" r="3.4" opacity="0.37"/>
 <circle class="track" cx="176" cy="110" r="3.4"/>
 <circle class="track" cx="188" cy="110" r="3.4"/>
 <circle class="track" cx="200" cy="110" r="3.4"/>

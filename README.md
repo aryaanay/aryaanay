@@ -53,10 +53,10 @@ Share of language bytes across my public project repositories.
 <!-- languages:start -->
 | Language | Share |
 | :--- | ---: |
-| TypeScript | 37.2% |
-| Jupyter Notebook | 35.8% |
-| HTML | 23.5% |
-| JavaScript | 1.4% |
+| TypeScript | 37.0% |
+| Jupyter Notebook | 35.6% |
+| HTML | 23.4% |
+| JavaScript | 1.8% |
 | CSS | 1.1% |
 | Other | 1.0% |
 <!-- languages:end -->
@@ -111,12 +111,12 @@ An AACUW research project that looks at what public companies say they have ship
 ## Recent public activity
 
 <!-- activity:start -->
+- **Dec 06, 2026** — Updated code in [singalong-lyrics](https://github.com/aryaanay/singalong-lyrics/commits)
+- **Dec 06, 2026** — Opened repository in [singalong-lyrics](https://github.com/aryaanay/singalong-lyrics)
 - **Nov 30, 2026** — Updated code in [ai-narrative-reality-gap](https://github.com/aryaanay/ai-narrative-reality-gap/commits)
 - **Nov 29, 2026** — Opened repository in [join-cardinality-audit](https://github.com/aryaanay/join-cardinality-audit)
 - **Nov 28, 2026** — Opened repository in [scheduled-run-audit](https://github.com/aryaanay/scheduled-run-audit)
 - **Nov 27, 2026** — Updated code in [skill-scout](https://github.com/aryaanay/skill-scout/commits)
-- **Nov 27, 2026** — Opened repository in [skill-scout](https://github.com/aryaanay/skill-scout)
-- **Nov 24, 2026** — Opened repository in [careerops-public-feed](https://github.com/aryaanay/careerops-public-feed)
 <!-- activity:end -->
 
 ## Get in touch
