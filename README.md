@@ -53,11 +53,11 @@ Share of language bytes across my public project repositories.
 <!-- languages:start -->
 | Language | Share |
 | :--- | ---: |
-| TypeScript | 36.0% |
-| Jupyter Notebook | 34.6% |
-| HTML | 22.8% |
-| Python | 3.0% |
-| JavaScript | 1.8% |
+| TypeScript | 35.4% |
+| Jupyter Notebook | 34.1% |
+| HTML | 22.4% |
+| Python | 3.2% |
+| JavaScript | 3.0% |
 | Other | 1.8% |
 <!-- languages:end -->
 
