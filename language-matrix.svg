@@ -55,7 +55,7 @@ text { fill:var(--ink); font:20px system-ui,sans-serif; }
 <circle class="track" cx="380" cy="20" r="3.4"/>
 <circle class="track" cx="392" cy="20" r="3.4"/>
 <text x="6" y="56">Jupyter</text>
-<text x="492" y="56" text-anchor="end">34.1%</text>
+<text x="492" y="56" text-anchor="end">34.0%</text>
 <circle class="track" cx="164" cy="50" r="3.4"/>
 <circle class="lit" cx="164" cy="50" r="3.4" opacity="1.00"/>
 <circle class="sweep" cx="164" cy="50" r="3.4" style="animation-delay:0.00s"/>
@@ -75,7 +75,7 @@ text { fill:var(--ink); font:20px system-ui,sans-serif; }
 <circle class="lit" cx="224" cy="50" r="3.4" opacity="1.00"/>
 <circle class="sweep" cx="224" cy="50" r="3.4" style="animation-delay:0.35s"/>
 <circle class="track" cx="236" cy="50" r="3.4"/>
-<circle class="lit" cx="236" cy="50" r="3.4" opacity="0.82"/>
+<circle class="lit" cx="236" cy="50" r="3.4" opacity="0.81"/>
 <circle class="sweep" cx="236" cy="50" r="3.4" style="animation-delay:0.42s"/>
 <circle class="track" cx="248" cy="50" r="3.4"/>
 <circle class="track" cx="260" cy="50" r="3.4"/>
@@ -122,7 +122,7 @@ text { fill:var(--ink); font:20px system-ui,sans-serif; }
 <circle class="track" cx="380" cy="80" r="3.4"/>
 <circle class="track" cx="392" cy="80" r="3.4"/>
 <text x="6" y="116">Python</text>
-<text x="492" y="116" text-anchor="end">3.2%</text>
+<text x="492" y="116" text-anchor="end">3.3%</text>
 <circle class="track" cx="164" cy="110" r="3.4"/>
 <circle class="lit" cx="164" cy="110" r="3.4" opacity="0.65"/>
 <circle class="sweep" cx="164" cy="110" r="3.4" style="animation-delay:0.00s"/>
@@ -146,9 +146,9 @@ text { fill:var(--ink); font:20px system-ui,sans-serif; }
 <circle class="track" cx="380" cy="110" r="3.4"/>
 <circle class="track" cx="392" cy="110" r="3.4"/>
 <text x="6" y="146">JavaScript</text>
-<text x="492" y="146" text-anchor="end">3.0%</text>
+<text x="492" y="146" text-anchor="end">3.2%</text>
 <circle class="track" cx="164" cy="140" r="3.4"/>
-<circle class="lit" cx="164" cy="140" r="3.4" opacity="0.60"/>
+<circle class="lit" cx="164" cy="140" r="3.4" opacity="0.63"/>
 <circle class="sweep" cx="164" cy="140" r="3.4" style="animation-delay:0.00s"/>
 <circle class="track" cx="176" cy="140" r="3.4"/>
 <circle class="track" cx="188" cy="140" r="3.4"/>
