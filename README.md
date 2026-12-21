@@ -53,11 +53,11 @@ Share of language bytes across my public project repositories.
 <!-- languages:start -->
 | Language | Share |
 | :--- | ---: |
-| TypeScript | 35.4% |
+| TypeScript | 35.3% |
 | Jupyter Notebook | 34.0% |
 | HTML | 22.4% |
+| JavaScript | 3.3% |
 | Python | 3.3% |
-| JavaScript | 3.2% |
 | Other | 1.8% |
 <!-- languages:end -->
 
@@ -111,7 +111,7 @@ An AACUW research project that looks at what public companies say they have ship
 ## Recent public activity
 
 <!-- activity:start -->
-- **Dec 20, 2026** — Published release in [Sidequest](https://github.com/aryaanay/Sidequest/releases)
+- **Dec 21, 2026** — Published release in [Sidequest](https://github.com/aryaanay/Sidequest/releases)
 - **Dec 19, 2026** — Opened repository in [Sidequest](https://github.com/aryaanay/Sidequest)
 - **Dec 07, 2026** — Opened repository in [ember-public-research](https://github.com/aryaanay/ember-public-research)
 - **Dec 07, 2026** — Updated code in [join-cardinality-audit](https://github.com/aryaanay/join-cardinality-audit/commits)
