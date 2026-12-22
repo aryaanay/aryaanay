@@ -112,7 +112,7 @@ An AACUW research project that looks at what public companies say they have ship
 
 <!-- activity:start -->
 - **Dec 21, 2026** — Published release in [Sidequest](https://github.com/aryaanay/Sidequest/releases)
-- **Dec 20, 2026** — Updated code in [Sidequest](https://github.com/aryaanay/Sidequest/commits)
+- **Dec 21, 2026** — Updated code in [Sidequest](https://github.com/aryaanay/Sidequest/commits)
 - **Dec 19, 2026** — Opened repository in [Sidequest](https://github.com/aryaanay/Sidequest)
 - **Dec 07, 2026** — Opened repository in [ember-public-research](https://github.com/aryaanay/ember-public-research)
 - **Dec 07, 2026** — Updated code in [join-cardinality-audit](https://github.com/aryaanay/join-cardinality-audit/commits)
