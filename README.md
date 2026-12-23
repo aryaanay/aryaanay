@@ -32,9 +32,9 @@ I’m interested in how people make decisions under uncertainty, especially in f
 <summary>Tools by category</summary>
 
 <!-- tools:start -->
-**Research** · Jupyter, NumPy, pandas, Python  
+**Research** · Jupyter, NumPy, pandas, Python, PyTorch  
 **Web** · Framer Motion, Next.js, React, Supabase, Tailwind CSS, TypeScript  
-**Automation** · GitHub Actions
+**Automation** · Docker, GitHub Actions
 <!-- tools:end -->
 
 </details>
@@ -53,12 +53,12 @@ Share of language bytes across my public project repositories.
 <!-- languages:start -->
 | Language | Share |
 | :--- | ---: |
-| TypeScript | 35.3% |
-| Jupyter Notebook | 34.0% |
-| HTML | 22.3% |
-| JavaScript | 3.4% |
-| Python | 3.3% |
-| Other | 1.8% |
+| Python | 72.6% |
+| Jupyter Notebook | 15.7% |
+| TypeScript | 5.3% |
+| HTML | 3.4% |
+| C++ | 2.1% |
+| Other | 0.9% |
 <!-- languages:end -->
 
 </details>
