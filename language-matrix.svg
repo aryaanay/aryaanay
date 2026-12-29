@@ -62,8 +62,7 @@ text { fill:var(--ink); font:20px system-ui,sans-serif; }
 <circle class="lit" cx="320" cy="20" r="3.4" opacity="1.00"/>
 <circle class="sweep" cx="320" cy="20" r="3.4" style="animation-delay:0.91s"/>
 <circle class="track" cx="332" cy="20" r="3.4"/>
-<circle class="lit" cx="332" cy="20" r="3.4" opacity="0.51"/>
-<circle class="sweep" cx="332" cy="20" r="3.4" style="animation-delay:0.98s"/>
+<circle class="lit" cx="332" cy="20" r="3.4" opacity="0.50"/>
 <circle class="track" cx="344" cy="20" r="3.4"/>
 <circle class="track" cx="356" cy="20" r="3.4"/>
 <circle class="track" cx="368" cy="20" r="3.4"/>
@@ -126,7 +125,7 @@ text { fill:var(--ink); font:20px system-ui,sans-serif; }
 <text x="6" y="116">HTML</text>
 <text x="492" y="116" text-anchor="end">3.4%</text>
 <circle class="track" cx="164" cy="110" r="3.4"/>
-<circle class="lit" cx="164" cy="110" r="3.4" opacity="0.67"/>
+<circle class="lit" cx="164" cy="110" r="3.4" opacity="0.68"/>
 <circle class="sweep" cx="164" cy="110" r="3.4" style="animation-delay:0.00s"/>
 <circle class="track" cx="176" cy="110" r="3.4"/>
 <circle class="track" cx="188" cy="110" r="3.4"/>

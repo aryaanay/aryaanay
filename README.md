@@ -112,11 +112,11 @@ An AACUW research project that looks at what public companies say they have ship
 
 <!-- activity:start -->
 - **Dec 29, 2026** — Published release in [PromptDoctor](https://github.com/aryaanay/PromptDoctor/releases)
+- **Dec 29, 2026** — Updated code in [ai-narrative-reality-gap](https://github.com/aryaanay/ai-narrative-reality-gap/commits)
 - **Dec 28, 2026** — Opened repository in [PromptDoctor](https://github.com/aryaanay/PromptDoctor)
 - **Dec 28, 2026** — Opened repository in [centerstage](https://github.com/aryaanay/centerstage)
 - **Dec 21, 2026** — Published release in [Sidequest](https://github.com/aryaanay/Sidequest/releases)
 - **Dec 21, 2026** — Updated code in [Sidequest](https://github.com/aryaanay/Sidequest/commits)
-- **Dec 19, 2026** — Opened repository in [Sidequest](https://github.com/aryaanay/Sidequest)
 <!-- activity:end -->
 
 ## Get in touch
