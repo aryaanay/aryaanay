@@ -53,12 +53,12 @@ Share of language bytes across my public project repositories.
 <!-- languages:start -->
 | Language | Share |
 | :--- | ---: |
-| Python | 72.6% |
+| Python | 72.5% |
 | Jupyter Notebook | 15.7% |
 | TypeScript | 5.3% |
 | HTML | 3.4% |
 | C++ | 2.1% |
-| Other | 0.9% |
+| Other | 1.0% |
 <!-- languages:end -->
 
 </details>
@@ -111,12 +111,12 @@ An AACUW research project that looks at what public companies say they have ship
 ## Recent public activity
 
 <!-- activity:start -->
-- **Dec 28, 2026** — Opened repository in [personal-ai-orchestration-harness](https://github.com/aryaanay/personal-ai-orchestration-harness)
+- **Dec 29, 2026** — Published release in [PromptDoctor](https://github.com/aryaanay/PromptDoctor/releases)
+- **Dec 28, 2026** — Opened repository in [PromptDoctor](https://github.com/aryaanay/PromptDoctor)
+- **Dec 28, 2026** — Opened repository in [centerstage](https://github.com/aryaanay/centerstage)
 - **Dec 21, 2026** — Published release in [Sidequest](https://github.com/aryaanay/Sidequest/releases)
 - **Dec 21, 2026** — Updated code in [Sidequest](https://github.com/aryaanay/Sidequest/commits)
 - **Dec 19, 2026** — Opened repository in [Sidequest](https://github.com/aryaanay/Sidequest)
-- **Dec 07, 2026** — Opened repository in [ember-public-research](https://github.com/aryaanay/ember-public-research)
-- **Dec 07, 2026** — Updated code in [join-cardinality-audit](https://github.com/aryaanay/join-cardinality-audit/commits)
 <!-- activity:end -->
 
 ## Get in touch

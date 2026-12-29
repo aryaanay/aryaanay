@@ -18,7 +18,7 @@ text { fill:var(--ink); font:20px system-ui,sans-serif; }
 }
 </style>
 <text x="6" y="26">Python</text>
-<text x="492" y="26" text-anchor="end">72.6%</text>
+<text x="492" y="26" text-anchor="end">72.5%</text>
 <circle class="track" cx="164" cy="20" r="3.4"/>
 <circle class="lit" cx="164" cy="20" r="3.4" opacity="1.00"/>
 <circle class="sweep" cx="164" cy="20" r="3.4" style="animation-delay:0.00s"/>
@@ -62,7 +62,7 @@ text { fill:var(--ink); font:20px system-ui,sans-serif; }
 <circle class="lit" cx="320" cy="20" r="3.4" opacity="1.00"/>
 <circle class="sweep" cx="320" cy="20" r="3.4" style="animation-delay:0.91s"/>
 <circle class="track" cx="332" cy="20" r="3.4"/>
-<circle class="lit" cx="332" cy="20" r="3.4" opacity="0.52"/>
+<circle class="lit" cx="332" cy="20" r="3.4" opacity="0.51"/>
 <circle class="sweep" cx="332" cy="20" r="3.4" style="animation-delay:0.98s"/>
 <circle class="track" cx="344" cy="20" r="3.4"/>
 <circle class="track" cx="356" cy="20" r="3.4"/>
@@ -171,7 +171,7 @@ text { fill:var(--ink); font:20px system-ui,sans-serif; }
 <circle class="track" cx="380" cy="140" r="3.4"/>
 <circle class="track" cx="392" cy="140" r="3.4"/>
 <text x="6" y="176">Other</text>
-<text x="492" y="176" text-anchor="end">0.9%</text>
+<text x="492" y="176" text-anchor="end">1.0%</text>
 <circle class="track" cx="164" cy="170" r="3.4"/>
 <circle class="lit" cx="164" cy="170" r="3.4" opacity="0.30"/>
 <circle class="track" cx="176" cy="170" r="3.4"/>
