@@ -54,11 +54,11 @@ Share of language bytes across my public project repositories.
 | Language | Share |
 | :--- | ---: |
 | Python | 72.4% |
-| Jupyter Notebook | 15.7% |
+| Jupyter Notebook | 15.6% |
 | TypeScript | 5.3% |
 | HTML | 3.4% |
 | C++ | 2.1% |
-| Other | 1.1% |
+| Other | 1.2% |
 <!-- languages:end -->
 
 </details>
@@ -111,12 +111,12 @@ An AACUW research project that looks at what public companies say they have ship
 ## Recent public activity
 
 <!-- activity:start -->
-- **Dec 30, 2026** — Published release in [PromptDoctor](https://github.com/aryaanay/PromptDoctor/releases)
+- **Dec 31, 2026** — Opened pull request in [centerstage](https://github.com/aryaanay/centerstage/pull/2)
+- **Dec 31, 2026** — Published release in [PromptDoctor](https://github.com/aryaanay/PromptDoctor/releases)
 - **Dec 30, 2026** — Updated code in [PromptDoctor](https://github.com/aryaanay/PromptDoctor/commits)
 - **Dec 30, 2026** — Opened issue in [centerstage](https://github.com/aryaanay/centerstage/issues/1)
 - **Dec 30, 2026** — Published release in [Sidequest](https://github.com/aryaanay/Sidequest/releases)
 - **Dec 30, 2026** — Updated code in [Sidequest](https://github.com/aryaanay/Sidequest/commits)
-- **Dec 29, 2026** — Updated code in [ai-narrative-reality-gap](https://github.com/aryaanay/ai-narrative-reality-gap/commits)
 <!-- activity:end -->
 
 ## Get in touch
