@@ -111,12 +111,12 @@ An AACUW research project that looks at what public companies say they have ship
 ## Recent public activity
 
 <!-- activity:start -->
+- **Jan 01, 2027** — Published release in [PromptDoctor](https://github.com/aryaanay/PromptDoctor/releases)
+- **Jan 01, 2027** — Opened pull request in [centerstage](https://github.com/aryaanay/centerstage/pull/5)
 - **Dec 31, 2026** — Opened pull request in [centerstage](https://github.com/aryaanay/centerstage/pull/2)
-- **Dec 31, 2026** — Published release in [PromptDoctor](https://github.com/aryaanay/PromptDoctor/releases)
-- **Dec 30, 2026** — Updated code in [PromptDoctor](https://github.com/aryaanay/PromptDoctor/commits)
+- **Dec 31, 2026** — Updated code in [PromptDoctor](https://github.com/aryaanay/PromptDoctor/commits)
 - **Dec 30, 2026** — Opened issue in [centerstage](https://github.com/aryaanay/centerstage/issues/1)
 - **Dec 30, 2026** — Published release in [Sidequest](https://github.com/aryaanay/Sidequest/releases)
-- **Dec 30, 2026** — Updated code in [Sidequest](https://github.com/aryaanay/Sidequest/commits)
 <!-- activity:end -->
 
 ## Get in touch
